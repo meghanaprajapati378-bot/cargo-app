@@ -1,0 +1,7 @@
+streamlit>=1.33
+opencv-python-headless>=4.8
+numpy>=1.24
+Pillow>=10.0
+pandas>=2.0
+# Optional (अधिक मज़बूत QR reader). Windows पर सीधे चलता है; Linux पर पहले: sudo apt install libzbar0
+# pyzbar>=0.1.9
